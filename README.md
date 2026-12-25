@@ -14,7 +14,7 @@ Software engineer working toward AI for application security: using ML and LLMs 
 - [access-review](https://github.com/AnoushahWasif/access-review): asks managers who should still have access, then checks that removed access is really gone. Next: safer job handling and more sign-in options.
 - [threatlens](https://github.com/AnoushahWasif/threatlens): ranks a project's vulnerable dependencies by real risk and drafts threat models. Next: the AWS deploy.
 - [home-security-lab](https://github.com/AnoushahWasif/home-security-lab): turns attacks on an SSH honeypot into incidents tagged with MITRE ATT&CK. Next: putting the honeypot online.
-- [islamabad-open-world](https://github.com/AnoushahWasif/islamabad-open-world): a driving game in a stylised Islamabad, built from real map data ([play it](https://anoushahwasif.github.io/islamabad-open-world/)). Next: fuller streets.
+- [islamabad-open-world](https://github.com/AnoushahWasif/islamabad-open-world): a driving game in a stylised Islamabad, built from real map data ([play it](https://anoushahwasif.github.io/islamabad-open-world/)). Next: a check on a real phone.
 - [csslp-notes](https://github.com/AnoushahWasif/csslp-notes): my study notes for the CSSLP secure software exam.
 
 ### Finished
