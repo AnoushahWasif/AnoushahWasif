@@ -11,9 +11,10 @@ Software engineer working toward AI for application security: using ML and LLMs 
 ### In progress
 
 - [agent-firewall](https://github.com/AnoushahWasif/agent-firewall): sits between an AI agent and its tools and stops secrets leaking. All 24 final-test attacks leaked data without it, none with it. Next: a run with a real local model.
-- [log-anomaly-detection](https://github.com/AnoushahWasif/log-anomaly-detection): finds failing jobs in 11.2 million log lines, catching 99.3% of failures at 20 alerts per 1,000 jobs. Next: AWS CloudTrail logs.
+- [log-anomaly-detection](https://github.com/AnoushahWasif/log-anomaly-detection): finds failing jobs in 11.2 million log lines, catching 99.3% of failures at 20 alerts per 1,000 jobs. Next: finding attackers in AWS CloudTrail logs.
 - [dns-server-python](https://github.com/AnoushahWasif/dns-server-python): a DNS server written from the raw bytes up, now a security sensor for a home network. Next: a trial on a real one.
-- [access-review](https://github.com/AnoushahWasif/access-review): asks managers who should still have access, then checks that removed access is really gone. Next: safer job handling and more sign-in options.
+- [mcp-security-scanner](https://github.com/AnoushahWasif/mcp-security-scanner): checks MCP servers for poisoned tools, with an open benchmark of 1,089 labelled examples ([try it](https://anoushahwasif.github.io/mcp-security-scanner/)). It wrongly flagged 1 of 379 honest tools. Next: catching more kinds of attacks.
+- [access-review](https://github.com/AnoushahWasif/access-review): asks managers who should still have access, then checks that removed access is really gone. Next: newer web tools, then email reminders.
 - [threatlens](https://github.com/AnoushahWasif/threatlens): ranks a project's vulnerable dependencies by real risk and drafts threat models. Next: the AWS deploy.
 - [home-security-lab](https://github.com/AnoushahWasif/home-security-lab): turns attacks on an SSH honeypot into incidents tagged with MITRE ATT&CK. Next: putting the honeypot online.
 - [islamabad-open-world](https://github.com/AnoushahWasif/islamabad-open-world): a driving game in a stylised Islamabad, built from real map data ([play it](https://anoushahwasif.github.io/islamabad-open-world/)). Next: a check on a real phone.
@@ -22,7 +23,6 @@ Software engineer working toward AI for application security: using ML and LLMs 
 ### Finished
 
 **Security**
-- [mcp-security-scanner](https://github.com/AnoushahWasif/mcp-security-scanner): finds poisoned tools in MCP servers. Caught all 4 in the blind test and wrongly flagged 1 of 379 honest tools ([results](https://anoushahwasif.github.io/mcp-security-scanner/)).
 - [prompt-injection-guard](https://github.com/AnoushahWasif/prompt-injection-guard): flags prompt injection before it reaches an LLM. Catches 97.4% at 0.8% false alarms on text like its training data.
 - [vuln-triage](https://github.com/AnoushahWasif/vuln-triage): ranks the vulnerabilities in a lockfile or SBOM by what to fix first.
 - [aws-misconfig-auditor](https://github.com/AnoushahWasif/aws-misconfig-auditor): finds risky AWS settings with 17 fixed rules, explained by a local LLM.
