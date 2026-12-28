@@ -4,8 +4,6 @@ Software engineer working toward AI for application security: using ML and LLMs 
 
 **See my portfolio: [anoushahwasif.github.io](https://anoushahwasif.github.io/)**
 
-[![My portfolio: security tools for AI and software](https://anoushahwasif.github.io/img/share.png)](https://anoushahwasif.github.io/)
-
 ## Projects
 
 ### In progress
