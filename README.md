@@ -11,7 +11,6 @@ Software engineer working toward AI for application security: using ML and LLMs 
 ### In progress
 
 - [agent-firewall](https://github.com/AnoushahWasif/agent-firewall): sits between an AI agent and its tools and stops secrets leaking. All 24 final-test attacks leaked data without it, none with it. Next: a run with a real local model.
-- [log-anomaly-detection](https://github.com/AnoushahWasif/log-anomaly-detection): finds failing jobs in 11.2 million log lines, catching 99.3% of failures at 20 alerts per 1,000 jobs. Next: finding attackers in AWS CloudTrail logs.
 - [dns-server-python](https://github.com/AnoushahWasif/dns-server-python): a DNS server written from the raw bytes up, now a security sensor for a home network. Next: a trial on a real one.
 - [mcp-security-scanner](https://github.com/AnoushahWasif/mcp-security-scanner): checks MCP servers for poisoned tools, with an open benchmark of 1,225 labelled examples ([try it](https://anoushahwasif.github.io/mcp-security-scanner/)). In a blind test it caught 145 of 178 published attacks it had never seen, and wrongly flagged 8 of 1,270 tools and other definitions from popular servers. Next: reading more kinds of server code.
 - [access-review](https://github.com/AnoushahWasif/access-review): asks managers who should still have access, then checks that removed access is really gone. Next: newer web tools, then email reminders.
@@ -31,6 +30,7 @@ Software engineer working toward AI for application security: using ML and LLMs 
 - [secure-fastapi-template](https://github.com/AnoushahWasif/secure-fastapi-template): a FastAPI starter with its security checks already working.
 
 **Machine learning**
+- [log-anomaly-detection](https://github.com/AnoushahWasif/log-anomaly-detection): finds failing jobs in 11.2 million log lines, catching 99.3% of failures at 20 alerts per 1,000 jobs. Also ranks unusual sessions in AWS CloudTrail logs for review.
 - [fraud-detection-pipeline](https://github.com/AnoushahWasif/fraud-detection-pipeline): catches 37 of 52 card frauds at about 1 alert per 1,000 transactions.
 - [review-sentiment-insights](https://github.com/AnoushahWasif/review-sentiment-insights): 93.2% accuracy on 400,000 Amazon reviews, plus what unhappy customers complain about.
 - [nba-match-predictor](https://github.com/AnoushahWasif/nba-match-predictor): picks 64.9% of 3,690 NBA games using only what was known before tip-off.
